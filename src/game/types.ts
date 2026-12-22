@@ -132,6 +132,8 @@ export type LoaderAudioAssets = {
   stage1?: HTMLAudioElement
   stage2?: HTMLAudioElement
   stage3?: HTMLAudioElement
+  stage5?: HTMLAudioElement
+  stage6?: HTMLAudioElement
 }
 
 export type Player = {

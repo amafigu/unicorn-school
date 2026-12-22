@@ -185,8 +185,8 @@ export const STAGES: StageConfig[] = [
         y: 260,
         question: {
           id: 'stage5Npc1Question',
-          prompt: 'KANNST DU MIR EIN LIED VORSINGEN?',
-          choices: ['JA!', 'NEIN'],
+          prompt: 'Vamos cantar uma música?',
+          choices: ['Sim!', 'Não', 'Mais tarde', 'Não sei'],
           correctIndex: 0,
         },
       },
@@ -197,9 +197,9 @@ export const STAGES: StageConfig[] = [
         y: 460,
         question: {
           id: 'stage5Npc2Question',
-          prompt: 'Was ist gross und hat grosse Zaehne?',
-          choices: ['Frosch', 'Biene', 'Schnecke', 'Hai'],
-          correctIndex: 3,
+          prompt: 'Tudo bem com você?',
+          choices: ['Tudo bem!', 'Estou bravo', 'Estou com sono', 'Não gosto'],
+          correctIndex: 0,
         },
       },
       {
@@ -209,9 +209,9 @@ export const STAGES: StageConfig[] = [
         y: 150,
         question: {
           id: 'stage5Npc3Question',
-          prompt: 'Wofür steht das "i" in Einhörnern?',
-          choices: ['Inaktiv', 'Immer', 'Individualität', 'Igel'],
-          correctIndex: 2,
+          prompt: 'Como você se chama?',
+          choices: ['Eu me chamo ...', 'Eu sou um cachorro', 'Tenho 100 anos', 'Tchau'],
+          correctIndex: 0,
         },
       },
     ],
@@ -230,8 +230,8 @@ export const STAGES: StageConfig[] = [
         y: 360,
         question: {
           id: 'stage6Npc1Question',
-          prompt: 'Was ist klein und hat kein Bein?',
-          choices: ['Schnecke', 'Ameize', 'Schlange', 'Frosch'],
+          prompt: 'Bom dia! Como você está?',
+          choices: ['Estou bem!', 'Estou um peixe', 'Sou uma cadeira', 'Não sei falar'],
           correctIndex: 0,
         },
       },
@@ -242,9 +242,9 @@ export const STAGES: StageConfig[] = [
         y: 150,
         question: {
           id: 'stage6Npc2Question',
-          prompt: 'Wie nennt man Baby-Einhörner?',
-          choices: ['Einhorn-Bebis', 'Fohlen', 'Einhörnchen', 'Stutfohlen'],
-          correctIndex: 1,
+          prompt: 'Você quer brincar comigo?',
+          choices: ['Sim, vamos!', 'Não, nunca', 'Estou com medo', 'Tchau'],
+          correctIndex: 0,
         },
       },
       {
@@ -254,15 +254,13 @@ export const STAGES: StageConfig[] = [
         y: 400,
         question: {
           id: 'stage6Npc3Question',
-          prompt: 'Welche Farbe symbolisiert Reinheit?',
-          choices: ['Gelb', 'Grün', 'Weiß', 'Rot'],
-          correctIndex: 2,
+          prompt: 'Diga: “por favor”.',
+          choices: ['Por favor', 'Obrigado', 'Oi', 'Boa noite'],
+          correctIndex: 0,
         },
       },
     ],
   },
-
-  // STUFE 7 (Ihre ursprüngliche Endstufe, jetzt erweitert)
   {
     name: 'stage7',
     background: 'stage7Background',
@@ -277,8 +275,8 @@ export const STAGES: StageConfig[] = [
         y: 360,
         question: {
           id: 'stage7Npc1Question',
-          prompt: 'Zum welchen Glitzer wird das Horn sein wenn es einfällt?',
-          choices: ['Regenbogen', 'Gold', 'Silber', 'Gelb'],
+          prompt: 'Você consegue! O que você responde?',
+          choices: ['Eu consigo!', 'Não consigo', 'Não quero', 'Não sei'],
           correctIndex: 0,
         },
       },
@@ -289,9 +287,9 @@ export const STAGES: StageConfig[] = [
         y: 200,
         question: {
           id: 'stage7Npc2Question',
-          prompt: 'Was hat Ohren, kann aber nicht hören?',
-          choices: ['Ein Baum', 'Eine Tasse', 'Ein Esel', 'Ein Löffel'],
-          correctIndex: 1,
+          prompt: 'Qual é a palavra mágica para pedir?',
+          choices: ['Por favor', 'Agora!', 'Me dá!', 'Sai!'],
+          correctIndex: 0,
         },
       },
       {
@@ -301,15 +299,13 @@ export const STAGES: StageConfig[] = [
         y: 100,
         question: {
           id: 'stage7Npc3Question',
-          prompt: 'Welches Tier kann seinen Schwanz abwerfen?',
-          choices: ['Hund', 'Katze', 'Eidechse', 'Affe'],
-          correctIndex: 2,
+          prompt: 'Quando você está feliz, você diz:',
+          choices: ['Estou feliz!', 'Estou um carro', 'Sou azul', 'Tenho asas'],
+          correctIndex: 0,
         },
       },
     ],
   },
-
-  // STUFE 8 (Neu)
   {
     name: 'stage8',
     background: 'stage8Background',
@@ -324,9 +320,9 @@ export const STAGES: StageConfig[] = [
         y: 400,
         question: {
           id: 'stage8Npc1Question',
-          prompt: 'Was ist immer nass?',
-          choices: ['Ein Handtuch', 'Ein Stein', 'Wasser', 'Eine Ente'],
-          correctIndex: 2,
+          prompt: 'Diga “obrigado”.',
+          choices: ['Obrigado', 'Por favor', 'Oi', 'Tchau'],
+          correctIndex: 0,
         },
       },
       {
@@ -336,9 +332,9 @@ export const STAGES: StageConfig[] = [
         y: 150,
         question: {
           id: 'stage8Npc2Question',
-          prompt: 'Wie viele Beine hat eine Spinne?',
-          choices: ['4', '6', '8', '10'],
-          correctIndex: 2,
+          prompt: 'Você quer um abraço?',
+          choices: ['Sim!', 'Não', 'Talvez', 'Não sei'],
+          correctIndex: 0,
         },
       },
       {
@@ -348,15 +344,13 @@ export const STAGES: StageConfig[] = [
         y: 250,
         question: {
           id: 'stage8Npc3Question',
-          prompt: 'Was macht ein Hund, wenn er sich freut?',
-          choices: ['Gähnen', 'Mit dem Schwanz wedeln', 'Kratzen', 'Bellen'],
-          correctIndex: 1,
+          prompt: 'Como você diz “tchau”?',
+          choices: ['Tchau!', 'Olá!', 'Por favor!', 'Obrigado!'],
+          correctIndex: 0,
         },
       },
     ],
   },
-
-  // STUFE 9 (Neu)
   {
     name: 'stage9',
     background: 'stage9Background',
@@ -371,9 +365,9 @@ export const STAGES: StageConfig[] = [
         y: 150,
         question: {
           id: 'stage9Npc1Question',
-          prompt: 'Welcher Planet ist der Erde am nächsten?',
-          choices: ['Jupiter', 'Mars', 'Venus', 'Saturn'],
-          correctIndex: 2,
+          prompt: 'Quantos anos você tem?',
+          choices: ['Eu tenho 7 anos', 'Eu tenho 70 anos', 'Eu sou um bebê', 'Eu sou um gato'],
+          correctIndex: 0,
         },
       },
       {
@@ -383,9 +377,9 @@ export const STAGES: StageConfig[] = [
         y: 350,
         question: {
           id: 'stage9Npc2Question',
-          prompt: 'Was ist die kleinste Einheit der Materie?',
-          choices: ['Molekül', 'Zelle', 'Atom', 'Staubkorn'],
-          correctIndex: 2,
+          prompt: 'Você gosta da sua família?',
+          choices: ['Sim, eu amo!', 'Não gosto', 'Não sei', 'Tchau'],
+          correctIndex: 0,
         },
       },
       {
@@ -395,15 +389,13 @@ export const STAGES: StageConfig[] = [
         y: 450,
         question: {
           id: 'stage9Npc3Question',
-          prompt: 'Wie viele Kontinente gibt es auf der Erde?',
-          choices: ['5', '6', '7', '8'],
-          correctIndex: 2,
+          prompt: 'Quando você está com sono, você diz:',
+          choices: ['Estou com sono', 'Estou voando', 'Estou azul', 'Sou uma bola'],
+          correctIndex: 0,
         },
       },
     ],
   },
-
-  // STUFE 10 (Neu)
   {
     name: 'stage10',
     background: 'stage10Background',
@@ -418,9 +410,9 @@ export const STAGES: StageConfig[] = [
         y: 250,
         question: {
           id: 'stage10Npc1Question',
-          prompt: 'Welche Farbe entsteht aus Blau und Gelb?',
-          choices: ['Rot', 'Violett', 'Orange', 'Grün'],
-          correctIndex: 3,
+          prompt: 'Diga: “eu te amo”.',
+          choices: ['Eu te amo', 'Eu sou um peixe', 'Eu não sei', 'Tchau'],
+          correctIndex: 0,
         },
       },
       {
@@ -430,8 +422,8 @@ export const STAGES: StageConfig[] = [
         y: 400,
         question: {
           id: 'stage10Npc2Question',
-          prompt: 'Was ist das Gegenteil von "schnell"?',
-          choices: ['Langsam', 'Leise', 'Groß', 'Kalt'],
+          prompt: 'Qual é uma boa resposta para “Tudo bem?”',
+          choices: ['Tudo bem!', 'Boa noite!', 'Tchau!', 'Cachorro!'],
           correctIndex: 0,
         },
       },
@@ -442,15 +434,13 @@ export const STAGES: StageConfig[] = [
         y: 450,
         question: {
           id: 'stage10Npc3Question',
-          prompt: 'Wie nennt man den kleinen Bruder eines Ponys?',
-          choices: ['Hengst', 'Fohlen', 'Esel', 'Stute'],
-          correctIndex: 1,
+          prompt: 'Você quer cantar agora?',
+          choices: ['Sim, vamos cantar!', 'Não, nunca', 'Estou bravo', 'Adeus'],
+          correctIndex: 0,
         },
       },
     ],
   },
-
-  // STUFE 11 (Neu)
   {
     name: 'stage11',
     background: 'stage11Background',
@@ -465,9 +455,9 @@ export const STAGES: StageConfig[] = [
         y: 200,
         question: {
           id: 'stage11Npc1Question',
-          prompt: 'Welche Form hat ein Ei?',
-          choices: ['Quadratisch', 'Rund', 'Oval', 'Dreieckig'],
-          correctIndex: 2,
+          prompt: 'Como você diz “boa noite”?',
+          choices: ['Boa noite', 'Bom dia', 'Boa tarde', 'Tchau'],
+          correctIndex: 0,
         },
       },
       {
@@ -477,9 +467,9 @@ export const STAGES: StageConfig[] = [
         y: 300,
         question: {
           id: 'stage11Npc2Question',
-          prompt: 'Was kann man fangen, aber nicht werfen?',
-          choices: ['Ein Ball', 'Einen Fisch', 'Eine Erkältung', 'Einen Stock'],
-          correctIndex: 2,
+          prompt: 'Diga: “eu gosto de você”.',
+          choices: ['Eu gosto de você', 'Eu sou uma mesa', 'Eu tenho 100 anos', 'Adeus'],
+          correctIndex: 0,
         },
       },
       {
@@ -489,15 +479,13 @@ export const STAGES: StageConfig[] = [
         y: 450,
         question: {
           id: 'stage11Npc3Question',
-          prompt: 'Wann gibt es mehr Sterne: Tag oder Nacht?',
-          choices: ['Tag', 'Nacht', 'Beide gleich', 'Nur bei Neumond'],
-          correctIndex: 1,
+          prompt: 'Quando você está triste, você diz:',
+          choices: ['Estou triste', 'Estou feliz', 'Estou voando', 'Sou um carro'],
+          correctIndex: 0,
         },
       },
     ],
   },
-
-  // STUFE 12 (Finale Stufe)
   {
     name: 'stage12',
     background: 'stage12Background',
@@ -512,13 +500,8 @@ export const STAGES: StageConfig[] = [
         y: 300,
         question: {
           id: 'stage12Npc1Question',
-          prompt: 'Was ist größer: ein Elefant oder ein Floh?',
-          choices: [
-            'Der Elefant',
-            'Der Floh',
-            'Sie sind gleich',
-            'Hängt von der Art ab',
-          ],
+          prompt: 'Para terminar: diga “até logo”! 😊',
+          choices: ['Até logo!', 'Bom dia!', 'Por favor!', 'Obrigado!'],
           correctIndex: 0,
         },
       },
@@ -529,9 +512,9 @@ export const STAGES: StageConfig[] = [
         y: 400,
         question: {
           id: 'stage12Npc2Question',
-          prompt: 'Was hat einen Hals, aber keinen Kopf?',
-          choices: ['Ein Mensch', 'Ein Baum', 'Eine Giraffe', 'Ein Hemd'],
-          correctIndex: 3,
+          prompt: 'Você foi incrível! O que você diz?',
+          choices: ['Muito obrigado!', 'Não sei', 'Não quero', 'Tchau'],
+          correctIndex: 0,
         },
       },
       {
@@ -541,11 +524,12 @@ export const STAGES: StageConfig[] = [
         y: 200,
         question: {
           id: 'stage12Npc3Question',
-          prompt: 'Was ist das magischste Wort der Welt?',
-          choices: ['Bitte', 'Danke', 'Simsalabim', 'Glitzer'],
-          correctIndex: 1, // Wir wählen 'Danke' als die netteste Antwort :)
+          prompt: 'Quer mandar um beijo para a família?',
+          choices: ['Sim! Um beijo!', 'Não', 'Talvez', 'Não sei'],
+          correctIndex: 0,
         },
       },
     ],
   },
+
 ]
